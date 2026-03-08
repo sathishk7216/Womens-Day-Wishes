@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Women's Day</title>
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+text-align:center;
+background:linear-gradient(135deg,#ff9ec4,#ffd6e7);
+overflow:hidden;
+}
+
+/* Card */
+.card{
+margin-top:120px;
+background:white;
+padding:40px;
+border-radius:15px;
+width:60%;
+margin-left:auto;
+margin-right:auto;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1{
+color:#e91e63;
+font-size:40px;
+}
+
+.quote{
+font-style:italic;
+margin-top:20px;
+font-size:22px;
+color:#444;
+}
+
+.from{
+margin-top:25px;
+font-weight:bold;
+color:#e91e63;
+font-size:20px;
+}
+
+/* Balloons */
+.balloon{
+position:absolute;
+bottom:-150px;
+width:60px;
+height:80px;
+border-radius:50%;
+animation:float 8s infinite;
+}
+
+.balloon:after{
+content:'';
+position:absolute;
+width:2px;
+height:60px;
+background:#555;
+left:50%;
+top:80px;
+}
+
+.balloon:nth-child(1){ left:10%; background:#ff4081; animation-duration:7s;}
+.balloon:nth-child(2){ left:30%; background:#ff9800; animation-duration:9s;}
+.balloon:nth-child(3){ left:50%; background:#9c27b0; animation-duration:8s;}
+.balloon:nth-child(4){ left:70%; background:#3f51b5; animation-duration:10s;}
+.balloon:nth-child(5){ left:90%; background:#4caf50; animation-duration:6s;}
+
+/* Floating hearts */
+.heart{
+position:absolute;
+font-size:24px;
+animation:hearts 6s linear infinite;
+}
+
+@keyframes float{
+0%{ transform:translateY(0);}
+100%{ transform:translateY(-110vh);}
+}
+
+@keyframes hearts{
+0%{ transform:translateY(0); opacity:1;}
+100%{ transform:translateY(-100vh); opacity:0;}
+} </style>
+
+</head>
+
+<body>
+
+<div class="card">
+<h1>🌸 Happy Women's Day - 2026🌸</h1>
+
+<p class="quote">
+“Without women, we cannot imagine love, warmth, and the true beauty of life.”
+</p>
+
+<p class="from">— Wishes by Sathish 💐</p>
+</div>
+
+<div class="balloon"></div>
+<div class="balloon"></div>
+<div class="balloon"></div>
+<div class="balloon"></div>
+<div class="balloon"></div>
+
+<div class="heart" style="left:20%">💖</div>
+<div class="heart" style="left:40%">💖</div>
+<div class="heart" style="left:60%">💖</div>
+<div class="heart" style="left:80%">💖</div>
+
+</body>
+</html>
